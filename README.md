@@ -1,4 +1,4 @@
-# Chrisore Microfinance Bank website
+# Microfinance Bank website
 
 A static, multi-page website. No build step and no dependencies.
 
@@ -14,7 +14,7 @@ Open the folder in VS Code and open `index.html` in a browser, or install the "L
 
 ## Before launch
 1. Fill every `[square bracket]` placeholder in `js/config.js` (phone, email, address, CBN licence, RC number, USSD code).
-2. Replace the illustrative rates, limits and fees with Chrisore's approved terms.
+2. Replace the illustrative rates, limits and fees with "#"'s approved terms.
 3. Replace the sample testimonials with real, permitted customer stories (or delete the section).
 4. Connect the forms: search `main.js` for "Connect your backend here" (contact and apply forms). They do not send data yet.
 5. Add real app store links, the internet banking portal link and social links.
