@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Apply now | Chrisore Microfinance Bank</title>
+<meta name="description" content="Start your Chrisore application for an account, loan or POS terminal.">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="apply">
+<div data-header></div>
+<main id="main">
+<section class="hero page-hero"><canvas data-waves aria-hidden="true"></canvas><div class="container">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Apply</span></nav>
+  <h1>Start your application</h1><p>It takes a few minutes. A Chrisore officer will confirm your documents before anything is activated.</p></div></section><section class="section"><div class="container" style="max-width:860px">
+ <ol class="stepper" aria-label="Progress"><li class="on">Product</li><li>About you</li><li>Review</li></ol>
+ <form id="apply-form" class="card" novalidate style="padding:36px">
+  <div data-step><h2 style="margin-bottom:22px">What would you like?</h2><div class="choice"><label><input type="radio" name="product" value="savings" checked><span>Savings account<small>Everyday saving</small></span></label><label><input type="radio" name="product" value="current"><span>Current account<small>Salary and spending</small></span></label><label><input type="radio" name="product" value="target"><span>Target savings<small>Save for a goal</small></span></label><label><input type="radio" name="product" value="fixed"><span>Fixed deposit<small>Earn on idle money</small></span></label><label><input type="radio" name="product" value="loan"><span>Personal loan<small>Borrow for personal needs</small></span></label><label><input type="radio" name="product" value="bcurrent"><span>Business account<small>For daily trade</small></span></label><label><input type="radio" name="product" value="bloan"><span>Business loan<small>Working capital</small></span></label><label><input type="radio" name="product" value="pos"><span>POS terminal<small>Accept card payments</small></span></label></div></div>
+  <div data-step hidden><h2 style="margin-bottom:22px">About you</h2><div class="form">
+   <div class="field full"><label for="an">Full name (as on your ID)</label><input id="an" name="name" required autocomplete="name"><span class="err"></span></div>
+   <div class="field"><label for="ap">Phone number</label><input id="ap" name="phone" type="tel" required data-v="phone" autocomplete="tel" placeholder="0801 234 5678"><span class="err"></span></div>
+   <div class="field"><label for="ae">Email (optional)</label><input id="ae" name="email" type="email" data-v="email" autocomplete="email"><span class="err"></span></div>
+   <div class="field"><label for="as">State</label><select id="as" name="state" required><option value="">Select</option><option>Lagos</option><option>Ogun</option><option>Oyo</option><option>Abuja (FCT)</option><option>Rivers</option><option>Kano</option><option>Other</option></select><span class="err"></span></div>
+   <div class="field"><label for="aw">Occupation</label><input id="aw" name="work" required placeholder="e.g. Trader, Teacher"><span class="err"></span></div>
+   <div class="field full"><label for="ab">Preferred branch</label><select id="ab" name="branch"><option>Head office</option><option>[Branch name]</option></select></div>
+   <p class="hint full">Do not enter your PIN, OTP, password or card number. You will be asked for your BVN and NIN in person.</p></div></div>
+  <div data-step hidden><h2 style="margin-bottom:22px">Review and submit</h2><div class="summary" data-summary></div>
+   <label style="display:flex;gap:10px;margin-top:22px;font-weight:600"><input type="checkbox" id="agree" style="margin-top:4px;accent-color:var(--teal)"> I confirm the details are correct and agree to Chrisore contacting me about this application.</label><span class="err" data-agree-err></span></div>
+  <div class="form-actions"><button type="button" class="btn btn-line" data-back>Back</button><button type="submit" class="btn btn-primary" data-next>Continue</button></div>
+ </form></div></section>
+</main>
+<div data-footer></div>
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calculators | Chrisore Microfinance Bank</title>
+<meta name="description" content="Estimate loan repayments, savings growth, fixed deposit returns and what you could borrow.">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="calculators">
+<div data-header></div>
+<main id="main">
+<section class="hero page-hero"><canvas data-waves aria-hidden="true"></canvas><div class="container">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Calculators</span></nav>
+  <h1>Plan before you commit</h1><p>Move the sliders to see what a loan, a savings plan or a fixed deposit could mean for you.</p></div></section>
+<section class="section dark" style="padding-top:0"><div class="container" id="loan">
+ <div class="calc-tabs" data-calc-tabs role="tablist" style="padding-top:8px">
+  <button type="button" role="tab" data-target="loan">Loan</button><button type="button" role="tab" data-target="save">Savings</button><button type="button" role="tab" data-target="fixed">Fixed deposit</button><button type="button" role="tab" data-target="eligibility">Eligibility</button></div>
+
+ <div class="calc glass" data-calc="loan"><div>
+   <div class="field"><label for="lt">Loan type</label><select id="lt" data-f="type"><option value="personal">Personal loan</option><option value="business">Business loan</option></select></div>
+   <div class="field"><label>Loan amount<output data-o="amt"></output></label><input type="range" data-f="amt" aria-label="Loan amount"></div><div class="field"><label>Duration<output data-o="term"></output></label><input type="range" data-f="term" aria-label="Duration"></div>
+   <p class="calc-note">Interest is <span data-o="rate"></span> on a reducing balance, plus a one-off admin fee. These are example terms.</p></div>
+  <div class="result" aria-live="polite"><small>Estimated monthly repayment</small><strong data-o="pmt"></strong><div class="line"><span>Total interest</span><b data-o="int"></b></div><div class="line"><span>Admin fee</span><b data-o="fee"></b></div><div class="line"><span>Total to repay</span><b data-o="tot"></b></div><div class="chart" data-chart aria-label="Balance falling each month"></div><small>Balance falling each month</small></div></div>
+
+ <div class="calc glass" data-calc="save" hidden><div>
+   <div class="field"><label for="st">Savings type</label><select id="st" data-f="type"><option value="regular">Regular savings</option><option value="target">Target savings</option></select></div>
+   <div class="field"><label>Monthly deposit<output data-o="amt"></output></label><input type="range" data-f="amt" aria-label="Monthly deposit"></div><div class="field"><label>Duration<output data-o="term"></output></label><input type="range" data-f="term" aria-label="Duration"></div>
+   <p class="calc-note">Rate: <span data-o="rate"></span>, compounded monthly. Example only, before any tax.</p></div>
+  <div class="result" aria-live="polite"><small>You could have</small><strong data-o="fv"></strong><div class="line"><span>You deposit</span><b data-o="dep"></b></div><div class="line"><span>Interest earned</span><b data-o="earn"></b></div></div></div>
+
+ <div class="calc glass" data-calc="fixed" hidden><div>
+   <div class="field"><label>Amount to invest<output data-o="amt"></output></label><input type="range" data-f="amt" aria-label="Amount to invest"></div><div class="field"><label>Duration<output data-o="term"></output></label><input type="range" data-f="term" aria-label="Duration"></div>
+   <p class="calc-note">Longer terms earn a higher rate. Example rates only.</p></div>
+  <div class="result" aria-live="polite"><small>Value at maturity</small><strong data-o="mat"></strong><div class="line"><span>Rate</span><b data-o="rate"></b></div><div class="line"><span>Interest earned</span><b data-o="int"></b></div></div></div>
+
+ <div class="calc glass" data-calc="eligibility" hidden><div>
+   <div class="field"><label>Monthly income<output data-o="inc"></output></label><input type="range" data-f="inc" aria-label="Monthly income"></div><div class="field"><label>Existing monthly repayments<output data-o="obl"></output></label><input type="range" data-f="obl" aria-label="Existing monthly repayments"></div><div class="field"><label>Loan duration<output data-o="term"></output></label><input type="range" data-f="term" aria-label="Loan duration"></div>
+   <p class="calc-note" data-o="msg"></p></div>
+  <div class="result" aria-live="polite"><small>You could be considered for up to</small><strong data-o="max"></strong><div class="line"><span>Room for a new repayment</span><b data-o="room"></b></div><small>This is a guide, not an offer. Approval depends on documents and credit checks.</small></div></div>
+</div></section>
+
+<section class="section bg-soft"><div class="container"><details><summary style="cursor:pointer;font:700 1.1rem var(--head)">View the repayment schedule for the loan above</summary>
+ <div class="table-wrap" style="margin-top:20px" id="sched-wrap"><table><thead><tr><th>Month</th><th class="num">Principal</th><th class="num">Interest</th><th class="num">Repayment</th><th class="num">Balance</th></tr></thead><tbody data-sched></tbody></table></div></details>
+ <div class="sec-head" style="margin-top:64px"><span class="eyebrow">Fees and limits</span><h2>What it costs and what you can do</h2></div>
+ <div class="table-wrap"><table><thead><tr><th>Item</th><th>Detail</th></tr></thead><tbody>
+  <tr><td>Loan admin fee</td><td>1% of the amount borrowed (illustrative)</td></tr><tr><td>Daily transfer limit</td><td>[Set by Chrisore]</td></tr><tr><td>Card maintenance</td><td>[Set by Chrisore]</td></tr><tr><td>Statement request</td><td>[Set by Chrisore]</td></tr></tbody></table></div></div></section>
+
+</main>
+<div data-footer></div>
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
